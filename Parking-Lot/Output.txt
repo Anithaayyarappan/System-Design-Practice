@@ -1,0 +1,12 @@
+BIKE-123 entered
+CAR-456 entered
+TRUCK-789 entered
+Currently parked vehicles: 3
+- BIKE-123
+- CAR-456
+- TRUCK-789
+Paid $ 20.0 via UPI ( ani@okicici )
+BIKE-123 exited
+Currently parked vehicles: 2
+- CAR-456
+- TRUCK-789
